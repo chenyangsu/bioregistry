@@ -78905,12 +78905,20 @@
       "name": "Charles Tapley Hoyt",
       "orcid": "0000-0003-4423-4370"
     },
+    "contributor_extras": [
+      {
+        "email": "cysu@stanford.edu",
+        "github": "chenyangsu",
+        "name": "Chen-Yang Su",
+        "orcid": "0000-0001-6071-4660"
+      }
+    ],
     "description": "A registry of code systems (each are small vocabularies themselves) used by HL7 international, related to FHIR.",
     "example": "AcknowledgementCondition",
-    "homepage": "https://terminology.hl7.org/codesystems-v2.html",
+    "homepage": "https://terminology.hl7.org/codesystems-v3.html",
     "name": "HL7 V3 Code System",
     "pattern": "^\\w+$",
-    "uri_format": "https://terminology.hl7.org/CodeSystem-v3-$1"
+    "uri_format": "http://terminology.hl7.org/CodeSystem/v3-$1"
   },
   "hmdb": {
     "biocontext": {
